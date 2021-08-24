@@ -1,5 +1,8 @@
 ---
 
+vault_owner: vault
+vault_group: vault
+
 vault_version: 1.8.0
 vault_type: ent
 
@@ -13,4 +16,4 @@ vault_cluster_addr: "https://{{ ansible_default_ipv4.address }}:8201"
 
 vault_license: "REDACTED"
 
-vault_audit_path: /var/log/vault-audit.log
+vault_audit_path: /var/log/vault/audit.log
